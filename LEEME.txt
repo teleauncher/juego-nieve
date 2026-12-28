@@ -1,0 +1,14 @@
+JUEGO DE NIEVE (Forge 1.20.1)
+
+COMANDOS (necesitan trucos activados o ser operador)
+  /juego iniciar
+  /juego detener
+
+COMO SE JUEGA
+  - Al iniciar recibes el arco de nieve y el carrito.
+  - Carrito: clic derecho en el suelo para ponerlo, clic derecho para subir,
+    ESPACIO muchas veces para avanzar, SHIFT para bajar. Va hacia donde miras.
+  - Arco de nieve: no necesita flechas.
+  - Congelado: pulsa ESPACIO 15 veces.
+  - 5 vidas. El dano quita vidas, no corazones.
+  - El calor baja en 3 minutos. Acercate (3 bloques) a una fogata encendida.
